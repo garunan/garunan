@@ -3,7 +3,7 @@
 
 ![Profile views](https://views.igorkowalczyk.dev/api/badge/garunan?label=views&labelColor=0000000&color=0000000&style=classic)
   
-<img width="300" height="177" alt="output-onlinepngtools (1)" src="https://github.com/user-attachments/assets/b116d5f0-6be8-4980-92de-9aaafb77733d" />
+<img width="300" height="177" alt="output-onlinepngtools (1)" src="https://github.com/user-attachments/assets/82bbff40-ff7a-42ef-a721-be12e48e0158" />
 
 feel free to interact w me, im a bit shy
 
