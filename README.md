@@ -5,5 +5,13 @@
 
 <sub> [guestbook!](https://garunan.atabook.org/) <sub>
 
-[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31tun4g3oquqldxlem2ytxhgji44&cover_image=true&theme=natemoo-re&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=ffffff&bar_color_cover=false)](https://github.com/kittinan/spotify-github-profile)
+<details closed>
+   <summary> <sub> main interests</summary>
+ <sub> dandy's world　petscop　sheriff domestic <br>
+castle crashers　battle block theater　horrorbrews <br>
+</details>
+</div> 
 
+<div align="center">
+
+[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31tun4g3oquqldxlem2ytxhgji44&cover_image=true&theme=natemoo-re&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=ffffff&bar_color_cover=false)](https://github.com/kittinan/spotify-github-profile)
