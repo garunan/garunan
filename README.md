@@ -5,8 +5,10 @@
 
 <sub> [guestbook!](https://garunan.atabook.org/) <sub>
 
+<div align="center">
+
 <details closed>
-   <summary> <sub> interests</summary>
+   <summary> ♡</summary>
  <sub> dandy's world　petscop　sheriff domestic <br>
 castle crashers　battle block theater　horrorbrews <br>
 </details>
