@@ -6,7 +6,7 @@
 <sub> [guestbook!](https://garunan.atabook.org/) <sub>
 
 <details closed>
-   <summary> <sub> main interests</summary>
+   <summary> <sub> interests</summary>
  <sub> dandy's world　petscop　sheriff domestic <br>
 castle crashers　battle block theater　horrorbrews <br>
 </details>
