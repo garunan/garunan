@@ -10,8 +10,6 @@
 <details closed>
    <summary> ♡</summary>
 
-<sub> hii i go by cory, ivan & whatevr name you call me as long as i recognise it :-D
-
  <sub> interests
  
  <sub> dandy's world　petscop　sheriff domestic <br>
