@@ -12,6 +12,8 @@
 
 <sub> hii i go by cory, ivan and whatevr name you call me as long as i recognise it :-D
 
+ <sub> interests
+ 
  <sub> dandy's world　petscop　sheriff domestic <br>
 castle crashers　battle block theater　horrorbrews <br>
  <sub> + more  <br>
