@@ -15,8 +15,6 @@ i go by cory, ivan & whatevr name you call me as long as i recognize it
 
 ㅤ
 
-i may ignore messages; don't take it personally!
-
 i'm usually somewhere uphill or @ spawn! w friends or by myself
 
 c+h is extremely encouraged! if i'm not seen w anyone YOU should sit w me!!!
