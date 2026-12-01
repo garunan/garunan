@@ -9,10 +9,19 @@
 
 <details closed>
    <summary> ♡</summary>
+ <sub> hii i'm to lazy to make a page so js have a readme for now,,
+    
+i go by cory, ivan and whatevr name you call me as long as i recognise it
 
- <sub> interests
+i'm usually somewhere uphill or @ spawn! with friends or by myself
 
- <sub> fnafb3　nintendo　dave and bambi <br>
+whispering to get my attention is preferred, i offtab a lot or js zone out sometimes
+
+c+h is extremely encouraged! If I'm not seen w anyone YOU should come sit w me!!!
+
+interests
+
+fnafb3　nintendo　dave and bambi <br>
 dandy's world　petscop　sheriff domestic <br>
 castle crashers　battle block theater　horrorbrews <br>
  <sub> <sub> + more  <br>
