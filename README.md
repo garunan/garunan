@@ -10,7 +10,7 @@
 <details closed>
    <summary> ♡</summary>
 
-<sub> i go by cory, ivan and whatevr name you call me as long as i recognise it :-D
+<sub> hii i go by cory, ivan and whatevr name you call me as long as i recognise it :-D
 
  <sub> dandy's world　petscop　sheriff domestic <br>
 castle crashers　battle block theater　horrorbrews <br>
