@@ -13,11 +13,23 @@
     
 i go by cory, ivan & whatevr name you call me as long as i recognize it
 
+ㅤ
+
+i may ignore messages; don't take it personally!
+
 i'm usually somewhere uphill or @ spawn! w friends or by myself
+
+c+h is extremely encouraged! If I'm not seen w anyone YOU should sit w me!!!
 
 whispering to get my attention is preferred, i offtab a lot or js zone out sometimes
 
-c+h is extremely encouraged! If I'm not seen w anyone YOU should sit w me!!!
+ㅤ
+
+basic dni criteria,, i block freely!
+
+proshippers/darkshippers go away!!!
+
+ㅤ
 
 interests
 
