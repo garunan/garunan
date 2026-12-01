@@ -10,7 +10,7 @@
 <details closed>
    <summary> ♡</summary>
 
-<sub> hii i go by cory, ivan and whatevr name you call me as long as i recognise it :-D
+<sub> hii i go by cory, ivan & whatevr name you call me as long as i recognise it :-D
 
  <sub> interests
  
