@@ -21,3 +21,13 @@ castle crashers　battle block theater　horrorbrews <br>
 <div align="center">
 
 [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31tun4g3oquqldxlem2ytxhgji44&cover_image=true&theme=natemoo-re&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=ffffff&bar_color_cover=false)](https://github.com/kittinan/spotify-github-profile)
+
+
+ <sub> why hello there little glistens
+ 
+<img width="73" height="100" alt="Crimson_Imp" src="https://github.com/user-attachments/assets/c5e4de16-83c5-4997-9558-d4244581ea8d" />
+<img width="68" height="100" alt="Wrapped_Chic" src="https://github.com/user-attachments/assets/b31aaaad-df65-4c63-9af7-ae72a8684b0c" />
+<img width="68" height="100" alt="Sparkling_Snow" src="https://github.com/user-attachments/assets/4625d9c2-f8e3-4e47-8ee7-13d86aa2c469" />
+<img width="50" height="100" alt="Perfect_Petals" src="https://github.com/user-attachments/assets/1c2b4378-4927-406a-b882-40fe415bb94e" />
+<img width="46" height="100" alt="Vintage_Glisten" src="https://github.com/user-attachments/assets/54df21a4-eff2-40c4-a8cb-67b9e9384769" />
+<img width="50" height="100" alt="Cozy_Sweater" src="https://github.com/user-attachments/assets/df525a67-e702-41e0-b5c7-49e2ee85c07f" />
