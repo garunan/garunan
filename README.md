@@ -12,7 +12,7 @@
 
  <sub> interests
 
- <sub> fnafb3　v-synths　dave and bambi <br>
+ <sub> fnafb3　nintendo　dave and bambi <br>
 dandy's world　petscop　sheriff domestic <br>
 castle crashers　battle block theater　horrorbrews <br>
  <sub> <sub> + more  <br>
