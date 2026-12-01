@@ -9,9 +9,7 @@
 
 <details closed>
    <summary> ♡</summary>
- <sub> hii i'm to lazy to make a page so js have a readme for now,,
-    
-i go by cory, ivan & whatevr name you call me as long as i recognize it
+<sub> hii i go by cory, ivan & whatevr name you call me as long as i recognize it
 
 ㅤ
 
