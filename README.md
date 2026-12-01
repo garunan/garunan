@@ -11,13 +11,13 @@
    <summary> ♡</summary>
  <sub> hii i'm to lazy to make a page so js have a readme for now,,
     
-i go by cory, ivan and whatevr name you call me as long as i recognise it
+i go by cory, ivan & whatevr name you call me as long as i recognize it
 
-i'm usually somewhere uphill or @ spawn! with friends or by myself
+i'm usually somewhere uphill or @ spawn! w friends or by myself
 
 whispering to get my attention is preferred, i offtab a lot or js zone out sometimes
 
-c+h is extremely encouraged! If I'm not seen w anyone YOU should come sit w me!!!
+c+h is extremely encouraged! If I'm not seen w anyone YOU should sit w me!!!
 
 interests
 
