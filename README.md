@@ -13,7 +13,7 @@
 
 ㅤ
 
-i'm usually somewhere uphill or @ spawn! w friends or by myself
+i'm usually somewhere uphill or @ spawn w friends or by myself
 
 c+h is extremely encouraged! if i'm not seen w anyone YOU should sit w me!!!
 
