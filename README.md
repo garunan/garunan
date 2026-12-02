@@ -46,6 +46,9 @@ castle crashers　battle block theater　horrorbrews <br>
 
 [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31tun4g3oquqldxlem2ytxhgji44&cover_image=true&theme=natemoo-re&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=ffffff&bar_color_cover=false)](https://github.com/kittinan/spotify-github-profile)
 
+<img width="150" height="20" alt="blinkie-cinemamirror" src="https://github.com/user-attachments/assets/ff493ec7-29d6-47e7-b520-3917f687cf5c" />
+
+
  <sub> why hello there little glistens
  
 <img width="76" height="100" alt="Crimson_Imp" src="https://github.com/user-attachments/assets/c5e4de16-83c5-4997-9558-d4244581ea8d" />
