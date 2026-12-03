@@ -1,7 +1,16 @@
 
 <div align ="center">
 
-<img width="300" height="177" alt="output-onlinepngtools (1)" src="https://github.com/user-attachments/assets/82bbff40-ff7a-42ef-a721-be12e48e0158" />
+
+ <sub> why hello there little glistens
+ 
+<img width="76" height="100" alt="Crimson_Imp" src="https://github.com/user-attachments/assets/c5e4de16-83c5-4997-9558-d4244581ea8d" />
+<img width="68" height="100" alt="Wrapped_Chic" src="https://github.com/user-attachments/assets/b31aaaad-df65-4c63-9af7-ae72a8684b0c" />
+<img width="68" height="100" alt="Sparkling_Snow" src="https://github.com/user-attachments/assets/4625d9c2-f8e3-4e47-8ee7-13d86aa2c469" />
+<img width="48" height="100" alt="Perfect_Petals" src="https://github.com/user-attachments/assets/1c2b4378-4927-406a-b882-40fe415bb94e" />
+<img width="45" height="100" alt="Vintage_Glisten" src="https://github.com/user-attachments/assets/54df21a4-eff2-40c4-a8cb-67b9e9384769" />
+<img width="48" height="100" alt="Cozy_Sweater" src="https://github.com/user-attachments/assets/df525a67-e702-41e0-b5c7-49e2ee85c07f" />
+
 
 <sub> [guestbook!](https://garunan.atabook.org/) <sub>
 
@@ -43,13 +52,3 @@ castle crashers　battle block theater　horrorbrews <br>
 </div> 
 
 <div align="center">
-
-
- <sub> why hello there little glistens
- 
-<img width="76" height="100" alt="Crimson_Imp" src="https://github.com/user-attachments/assets/c5e4de16-83c5-4997-9558-d4244581ea8d" />
-<img width="68" height="100" alt="Wrapped_Chic" src="https://github.com/user-attachments/assets/b31aaaad-df65-4c63-9af7-ae72a8684b0c" />
-<img width="68" height="100" alt="Sparkling_Snow" src="https://github.com/user-attachments/assets/4625d9c2-f8e3-4e47-8ee7-13d86aa2c469" />
-<img width="48" height="100" alt="Perfect_Petals" src="https://github.com/user-attachments/assets/1c2b4378-4927-406a-b882-40fe415bb94e" />
-<img width="45" height="100" alt="Vintage_Glisten" src="https://github.com/user-attachments/assets/54df21a4-eff2-40c4-a8cb-67b9e9384769" />
-<img width="48" height="100" alt="Cozy_Sweater" src="https://github.com/user-attachments/assets/df525a67-e702-41e0-b5c7-49e2ee85c07f" />
