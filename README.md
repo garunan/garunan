@@ -12,9 +12,10 @@
 <details closed>
    <summary> ♡</summary>
 <sub> hii i go by cory, ivan & whatevr name you call me as long as i recognize it
+<sub> ftm hehim ok
 
-ㅤ
-
+ 
+</sub>
 i'm usually somewhere uphill or w friends
 
 c+h is extremely encouraged! if i'm not seen w anyone YOU should sit w me!!!
