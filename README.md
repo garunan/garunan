@@ -10,7 +10,7 @@
 <div align="center">
 
 <details closed>
-   <summary> </summary>
+   <summary>ׅ𓏼</summary>
 <sub> hii i go by cory, ivan & whatevr name you call me as long as i recognize it
 
 ㅤ
