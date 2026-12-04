@@ -33,7 +33,7 @@ interests
 
 fnafb3　nintendo　dave and bambi <br>
 
-dandy's world　petscop　sheriff domestic <br>
+deltarune　petscop　sheriff domestic <br>
 
 castle crashers　battle block theater　horrorbrews <br>
 
