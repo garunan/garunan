@@ -12,9 +12,10 @@
 <details closed>
    <summary> ♡</summary>
 <sub> hii i go by cory, ivan & whatevr name you call me as long as i recognize it
- 
-</sub>
-i'm usually somewhere uphill or w friends
+
+ㅤ
+
+ i'm usually somewhere uphill or w friends
 
 c+h is extremely encouraged! if i'm not seen w anyone YOU should sit w me!!!
 
