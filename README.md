@@ -12,8 +12,6 @@
 <details closed>
    <summary> ♡</summary>
 <sub> hii i go by cory, ivan & whatevr name you call me as long as i recognize it
-<sub> ftm hehim ok
-
  
 </sub>
 i'm usually somewhere uphill or w friends
