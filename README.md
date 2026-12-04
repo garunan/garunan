@@ -2,7 +2,7 @@
 <div align ="center">
 
 
-<img width="244" height="200" alt="petscop" src="https://github.com/user-attachments/assets/1434d9ef-cee5-454e-b666-9edd7515e0e3" />
+ <img width="100" height="100" alt="petscop-care-petscop" src="https://github.com/user-attachments/assets/95df5840-a828-4b6f-a85f-0991bc0f7837" />
 
 
 <sub> [guestbook!](https://garunan.atabook.org/) <sub>
