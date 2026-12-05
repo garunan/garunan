@@ -1,3 +1,12 @@
+<div align ="center">
+
+DO NOT USE DECOMYTREE it's an ai copy of color my tree!!!
+
+[read here!](https://github.com/DECOTREEISANAICOPY)
+
+<sub> github above not mine
+
+***
 
 <div align ="center">
 
