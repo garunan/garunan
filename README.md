@@ -1,6 +1,6 @@
 <div align ="center">
 
-<sub> DO NOT USE DECOMYTREE it's an ai copy of color my tree!!!
+<sub> DO NOT USE DECOMYTREE it's an ai copy
 
 <sub> link below isn't mine
 
