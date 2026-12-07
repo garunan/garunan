@@ -54,4 +54,4 @@ castle crashers　battle block theater　horrorbrews <br>
 
 
 
-[![Discord Presence](https://lanyard.cnrad.dev/api/1241318235081674846?theme=dark&bg=000000&animated=false&hideDiscrim=true&borderRadius=50&idleMessage=Probably%20doing%20something%20else...)](https://discord.com/users/1241318235081674846)
+[![Discord Presence](https://lanyard.cnrad.dev/api/1241318235081674846?theme=dark&bg=000000&animated=trueDiscrim=true&borderRadius=50&idleMessage=Probably%20doing%20something%20else...)](https://discord.com/users/1241318235081674846)
