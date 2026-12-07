@@ -31,7 +31,7 @@ proshippers/darkshippers go away!!!
 
 interests
 
-fnafb3　nintendo　dave and bambi <br>
+fnafb3　fnaf　dave and bambi <br>
 
 deltarune　petscop　sheriff domestic <br>
 
