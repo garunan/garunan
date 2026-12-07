@@ -51,7 +51,3 @@ castle crashers　battle block theater　horrorbrews <br>
 <div align="center">
 
  [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31tun4g3oquqldxlem2ytxhgji44&cover_image=true&theme=natemoo-re&show_offline=false&background_color=121212&interchange=true&profanity=false&hide_remaster=false&bar_color=ffffff&bar_color_cover=false)](https://github.com/kittinan/spotify-github-profile)
-
-
-
-[![Discord Presence](https://lanyard.cnrad.dev/api/1241318235081674846?theme=dark&bg=000000&animated=trueDiscrim=true&borderRadius=50&idleMessage=Probably%20doing%20something%20else...)](https://discord.com/users/1241318235081674846)
