@@ -12,6 +12,11 @@
 <details closed>
    <summary>ׅ𓏼</summary>
 <sub> hii i go by cory, ivan & whatevr name you call me as long as i recognize it
+   
+#1 phantom freddy fan dat my goat ;-;
+
+<img width="100" height="100" alt="PhantomFreddy_fw" src="https://github.com/user-attachments/assets/ca034c63-3ec8-4695-a891-911428e7dc2a" />
+
 
 ㅤ
 
