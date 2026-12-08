@@ -1,6 +1,6 @@
 <div align ="center">
 
-<sub> ty [@pt-fandom](https://github.com/pt-fandom)ㅤ,ㅤ[@pt-everypony](https://github.com/pt-everypony)
+<sub> [@pt-fandom](https://github.com/pt-fandom)ㅤ[@pt-everypony](https://github.com/pt-everypony)
 
 <img width="200" height="200" alt="4ldphoto1" src="https://github.com/user-attachments/assets/24c1c8aa-f7ab-446f-87bd-6a03c89f1d10" />
 
