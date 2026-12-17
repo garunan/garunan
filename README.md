@@ -5,7 +5,7 @@
 <img width="200" height="200" alt="4ldphoto1" src="https://github.com/user-attachments/assets/24c1c8aa-f7ab-446f-87bd-6a03c89f1d10" />
 
 
-<sub> [guestbook](https://garunan.atabook.org/)ㅤ[prns](https://pronouns.cc/@garunan)ㅤ[straw](https://freddyornot.straw.page/)
+<sub> [guestbook](https://garunan.atabook.org/)ㅤ﹒ㅤ[prns](https://pronouns.cc/@garunan)ㅤ﹒ㅤ[straw](https://freddyornot.straw.page/)
 
 
 <div align="center">
