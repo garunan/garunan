@@ -2,8 +2,7 @@
 
 <sub> [@pt-fandom](https://github.com/pt-fandom)ㅤ[@pt-everypony](https://github.com/pt-everypony)
 
-<img width="177" height="290" alt="Screenshot 2026-12-20 115103" src="https://github.com/user-attachments/assets/0b31e8f7-5f55-469e-a709-96867b6f96cb" />
-
+<img width="330" height="240" alt="image01" src="https://github.com/user-attachments/assets/7ef0d602-5c39-460d-8507-6b03f1cb0443" />
 
 <sub>[prns](https://pronouns.cc/@garunan)ㅤ﹒ㅤ[ata](https://garunan.atabook.org/)
 
