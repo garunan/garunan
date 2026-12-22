@@ -4,8 +4,6 @@
 
 <img width="188" height="187" alt="Cameras_Ralph_5" src="https://github.com/user-attachments/assets/f726e137-2afe-46e3-bc66-aa24b2a6f42b" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Agrave+Pro&size=11&duration=4981&pause=1000&color=F7F7F7&center=true&width=435&height=16&lines=you+have+been+forwarded+to+a+game+over+screen;if+you+think+there's+been+an+error%2C+press+the+confirm+key+to+retry.)](https://git.io/typing-svg)
-
 <sub>[guestbook](https://garunan.atabook.org/)
 
 
