@@ -2,7 +2,9 @@
 
 <sub> [@pt-fandom](https://github.com/pt-fandom)ㅤ[@pt-everypony](https://github.com/pt-everypony)
 
-<img width="200" height="200" alt="4ldphoto1" src="https://github.com/user-attachments/assets/86c59e98-9605-4d33-aa8e-153c21cf1a6e" />
+<img width="188" height="187" alt="Cameras_Ralph_5" src="https://github.com/user-attachments/assets/f726e137-2afe-46e3-bc66-aa24b2a6f42b" />
+
+![](https://files.catbox.moe/x6e0z8.ogg)
 
 <sub>[guestbook](https://garunan.atabook.org/)
 
