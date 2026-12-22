@@ -4,7 +4,7 @@
 
 <img width="200" height="200" alt="4ldphoto1" src="https://github.com/user-attachments/assets/86c59e98-9605-4d33-aa8e-153c21cf1a6e" />
 
-<sub>[prns](https://pronouns.cc/@garunan)ㅤ﹒ㅤ[ata](https://garunan.atabook.org/)
+<sub>[guestbook](https://garunan.atabook.org/)
 
 
 <div align="center">
