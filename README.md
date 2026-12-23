@@ -41,6 +41,12 @@ castle crashers　battle block theater　horrorbrews <br>
 
 ㅤ
 
+ me
+ 
+ [01](https://freddy-fazbears-pizza.fandom.com/wiki/Ralph) ˒ [02](https://frick-fazbears.fandom.com/wiki/Ralph) ˒ [03](https://petscop.fandom.com/wiki/Paul)
+
+ㅤ
+
  #1 phantom freddy fan dat my goat ;-;
 
 <img width="100" height="100" alt="PhantomFreddy_fw" src="https://github.com/user-attachments/assets/ca034c63-3ec8-4695-a891-911428e7dc2a" />
